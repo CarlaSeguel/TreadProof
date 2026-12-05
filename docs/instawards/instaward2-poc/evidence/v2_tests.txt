@@ -1,0 +1,34 @@
+   Compiling stellar-strkey v0.0.13
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.3.1
+   Compiling stellar-xdr v28.0.0
+   Compiling rand v0.8.8
+   Compiling ark-std v0.5.0
+   Compiling ark-serialize v0.5.0
+   Compiling ark-ff v0.5.0
+   Compiling ark-poly v0.5.0
+   Compiling ark-ec v0.5.0
+   Compiling soroban-env-macros v28.0.2
+   Compiling soroban-spec v28.0.0
+   Compiling ark-bls12-381 v0.5.0
+   Compiling ark-bn254 v0.5.0
+   Compiling soroban-spec-rust v28.0.0
+   Compiling soroban-env-common v28.0.2
+   Compiling soroban-sdk-macros v28.0.0
+   Compiling soroban-env-host v28.0.2
+   Compiling soroban-ledger-snapshot v28.0.0
+   Compiling soroban-sdk v28.0.0
+   Compiling mass_comparison_anchor_v2 v0.1.0 (/home/carla/treadproof-instaward2-poc/mass_comparison_anchor_v2)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 43s
+     Running unittests src/lib.rs (target/debug/deps/mass_comparison_anchor_v2-4492e4235fb75226)
+
+running 6 tests
+test tests::test_duplicate_rejected ... ok
+test tests::test_anchor_and_get ... ok
+test tests::test_unregistered_batch_returns_none ... ok
+test tests::test_wrong_registry_rejected ... ok
+test tests::test_wrong_signer_rejected - should panic ... ok
+test tests::test_zero_hash_rejected ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+

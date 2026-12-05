@@ -1,0 +1,5 @@
+rustc 1.98.1 (48a229cea 2026-09-01)
+cargo 1.98.1 (797e8a9bc 2026-08-05)
+stellar 30.0.1 (f2a7b74175c34585f3b30a1abf42a2d41cbcc390)
+stellar-xdr 30.0.0 (3c2aa43d2ab54d429ae44aa5143d805bf5dba7e2)
+xdr (4f524bbac80c781c06e4fb5fc93a2d0d331d6705)

@@ -1,0 +1,18 @@
+Ledger actual: 6081466
+
+=== WASM ===
+Activo hasta ledger: 6681299
+Ledgers restantes: 599833
+Dias aproximados: 34.71
+
+=== INSTANCE ===
+Activo hasta ledger: 6681289
+Ledgers restantes: 599823
+Dias aproximados: 34.71
+
+=== BATCH_4 ===
+Activo hasta ledger: 6681320
+Ledgers restantes: 599854
+Dias aproximados: 34.71
+
+MASS_COMPARISON_TTL_READ_PASS
